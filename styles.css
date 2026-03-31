@@ -1,0 +1,64 @@
+/* Στυλ για όλη τη σελίδα */
+body {
+    background-color: #f0f0f0; /* Ανοιχτό φόντο */
+    font-family: Arial; /* Γραμματοσειρά */
+    text-align: center; /* Κεντράρισμα */
+}
+
+/* ID για τον τίτλο */
+#title {
+    color: darkblue; /* Χρώμα τίτλου */
+}
+
+/* Πίνακας στο κέντρο */
+table {
+    margin: auto;
+    border-collapse: collapse; /* Ενώνει τα borders */
+}
+
+/* Κελιά πίνακα */
+td {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black; /* Περίγραμμα */
+    padding: 5px;
+}
+
+/* Ατομικός αριθμός */
+.number {
+    font-size: 12px;
+    text-align: left; /* Πάνω αριστερά */
+}
+
+/* Σύμβολο στοιχείου */
+.symbol {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ===== Κατηγορίες στοιχείων ===== */
+
+/* Αλκάλια μέταλλα */
+.alkali {
+    background-color: lightcoral;
+}
+
+/* Αλκαλικές γαίες */
+.alkaline {
+    background-color: lightyellow;
+}
+
+/* Μεταλλοειδή */
+.metalloid {
+    background-color: lightgray;
+}
+
+/* Μη μέταλλα */
+.nonmetal {
+    background-color: lightblue;
+}
+
+/* Ευγενή αέρια */
+.noble {
+    background-color: plum;
+}
